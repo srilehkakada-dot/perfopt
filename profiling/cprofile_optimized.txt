@@ -1,0 +1,30 @@
+cProfile output — optimized
+============================================================
+         3735930 function calls (3735910 primitive calls) in 1.176 seconds
+
+   Ordered by: cumulative time
+   List reduced from 141 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.002    0.002    1.176    1.176 C:\Users\srile\Downloads\perfopt_submission\perfopt\optimized\data_processor.py:202(run_pipeline)
+        1    0.178    0.178    0.955    0.955 C:\Users\srile\Downloads\perfopt_submission\perfopt\optimized\data_processor.py:33(generate_sales_data)
+    50000    0.028    0.000    0.233    0.000 C:\Users\srile\Downloads\perfopt_submission\perfopt\optimized\data_processor.py:57(_random_suffix)
+   150000    0.081    0.000    0.213    0.000 C:\Program Files\Python314\Lib\random.py:335(randint)
+    50000    0.126    0.000    0.195    0.000 C:\Program Files\Python314\Lib\random.py:460(choices)
+   250000    0.109    0.000    0.175    0.000 C:\Program Files\Python314\Lib\random.py:245(_randbelow_with_getrandbits)
+   100000    0.047    0.000    0.132    0.000 C:\Program Files\Python314\Lib\random.py:347(choice)
+    50000    0.085    0.000    0.085    0.000 {method 'strftime' of 'datetime.date' objects}
+        1    0.003    0.003    0.085    0.085 C:\Users\srile\Downloads\perfopt_submission\perfopt\optimized\data_processor.py:142(compute_statistics)
+   150004    0.057    0.000    0.057    0.000 {built-in method builtins.round}
+        1    0.030    0.030    0.054    0.054 C:\Users\srile\Downloads\perfopt_submission\perfopt\optimized\data_processor.py:72(clean_product_names)
+   150000    0.034    0.000    0.051    0.000 C:\Program Files\Python314\Lib\random.py:500(uniform)
+   550000    0.050    0.000    0.050    0.000 {method 'random' of '_random.Random' objects}
+   384295    0.041    0.000    0.041    0.000 {method 'getrandbits' of '_random.Random' objects}
+        1    0.000    0.000    0.041    0.041 C:\Program Files\Python314\Lib\statistics.py:632(pstdev)
+        1    0.022    0.022    0.041    0.041 C:\Program Files\Python314\Lib\statistics.py:1511(_ss)
+        1    0.000    0.000    0.041    0.041 C:\Program Files\Python314\Lib\statistics.py:158(mean)
+        1    0.017    0.017    0.041    0.041 C:\Program Files\Python314\Lib\statistics.py:1453(_sum)
+   100000    0.016    0.000    0.037    0.000 C:\Program Files\Python314\Lib\statistics.py:1597(_exact_ratio)
+   400000    0.031    0.000    0.031    0.000 {built-in method math.floor}
+
+

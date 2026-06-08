@@ -1,0 +1,58 @@
+{
+  "n_records": 50000,
+  "individual_functions": {
+    "clean_product_names": {
+      "original": 0.06337,
+      "optimized": 0.047697,
+      "speedup": 1.33
+    },
+    "find_duplicate_customers_500": {
+      "original": 0.009545,
+      "optimized": 0.000114,
+      "speedup": 83.73
+    },
+    "find_duplicate_customers_50k_optimized": {
+      "time": 0.006419,
+      "note": "original omitted \u2014 O(n\u00b2) on 50k would take ~hours"
+    },
+    "get_total_revenue": {
+      "original": 0.00406,
+      "optimized": 0.001975,
+      "speedup": 2.06
+    },
+    "top_n_products_2k": {
+      "original": 0.402276,
+      "optimized": 0.000127,
+      "speedup": 3167.53
+    },
+    "top_n_products_50k_optimized": {
+      "time": 0.001818,
+      "note": "original omitted \u2014 O(n\u00b2) bubble sort on 50k would be impractical"
+    },
+    "search_products": {
+      "original": 0.024316,
+      "optimized": 0.015755,
+      "speedup": 1.54
+    },
+    "compute_statistics": {
+      "original": 0.008957,
+      "optimized": 0.043287,
+      "speedup": 0.21
+    }
+  },
+  "full_pipeline": {
+    "original_times": [
+      0.8058,
+      0.8047,
+      0.8304
+    ],
+    "optimized_times": [
+      0.4045,
+      0.3996,
+      0.4185
+    ],
+    "original_mean": 0.8136,
+    "optimized_mean": 0.4075,
+    "speedup": 2.0
+  }
+}

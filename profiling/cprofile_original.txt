@@ -1,0 +1,30 @@
+cProfile output — original
+============================================================
+         8482616 function calls (8482612 primitive calls) in 2.668 seconds
+
+   Ordered by: cumulative time
+   List reduced from 93 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.008    0.008    2.668    2.668 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:236(run_pipeline)
+        1    0.680    0.680    1.161    1.161 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:138(top_n_products_by_revenue)
+        1    0.205    0.205    1.074    1.074 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:27(generate_sales_data)
+  4198010    0.506    0.000    0.506    0.000 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:97(compute_revenue)
+        1    0.182    0.182    0.271    0.271 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:60(clean_product_names)
+    50000    0.032    0.000    0.259    0.000 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:52(_random_suffix)
+   150000    0.087    0.000    0.230    0.000 C:\Program Files\Python314\Lib\random.py:335(randint)
+    50000    0.139    0.000    0.215    0.000 C:\Program Files\Python314\Lib\random.py:460(choices)
+   250000    0.117    0.000    0.189    0.000 C:\Program Files\Python314\Lib\random.py:245(_randbelow_with_getrandbits)
+   100000    0.050    0.000    0.144    0.000 C:\Program Files\Python314\Lib\random.py:347(choice)
+    50000    0.105    0.000    0.105    0.000 {method 'strftime' of 'datetime.date' objects}
+   750000    0.083    0.000    0.083    0.000 {method 'lower' of 'str' objects}
+        1    0.017    0.017    0.080    0.080 C:\Users\srile\Downloads\perfopt_submission\perfopt\original\data_processor.py:154(search_products)
+   150004    0.068    0.000    0.068    0.000 {built-in method builtins.round}
+   550000    0.056    0.000    0.056    0.000 {method 'random' of '_random.Random' objects}
+   150000    0.037    0.000    0.056    0.000 C:\Program Files\Python314\Lib\random.py:500(uniform)
+    50000    0.010    0.000    0.050    0.000 C:\Program Files\Python314\Lib\re\__init__.py:287(compile)
+   384295    0.044    0.000    0.044    0.000 {method 'getrandbits' of '_random.Random' objects}
+    50000    0.022    0.000    0.040    0.000 C:\Program Files\Python314\Lib\re\__init__.py:330(_compile)
+   400000    0.033    0.000    0.033    0.000 {built-in method math.floor}
+
+
